@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html> 
+<head>  
+    <title>Versace</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<style>
+            body, html {
+        background-color: white;
+        height: 100%;
+        margin: 0;
+        background-attachment: fixed;
+        font-family: Helvetica;
+        }
+    p {
+        font-family: Helvetica;
+    }
+
+        nav {
+            background-color: #FFD700;
+            padding: 0px;
+        }
+        ul {
+            list-style-type: none;
+            float: right;
+            margin: 0;
+            background-color: #FFD700;
+            padding: 0;
+            display: flex; /* Display list items in a row */
+        }
+
+        a {
+            color: black;
+            text-decoration: none;
+            padding: 20px 20px;
+            display: block;
+        }
+        a:hover {
+            border-radius: 0px;
+            color: white;
+            padding: 8x 8px;
+        }
+        .nav{
+            margin-right: 20px;
+            background-color: #FFD700;
+            float: right;
+            display: inline-block;
+        }   
+        header {
+            background-color: #FFD700;
+        }
+
+.sidenav {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #111;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+}
+
+.sidenav a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidenav a:hover {
+  color: #f1f1f1;
+}
+
+.sidenav .closebtn {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 36px;
+  margin-left: 50px;
+}
+
+#main {
+  transition: margin-left .5s;
+  padding: 40px;
+}
+
+@media screen and (max-height: 450px) {
+  .sidenav {padding-top: 15px;}
+  .sidenav a {font-size: 18px;}
+}
+
+div.gallery {
+  border: 1px solid #ccc;
+}
+
+div.gallery:hover {
+  border: 1px solid #777;
+}
+
+div.gallery img {
+  width: 100%;
+  height: auto;
+}
+
+div.desc {
+  padding: 15px;
+  text-align: center;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.responsive {
+  padding: 0 6px;
+  float: left;
+  width: 24.99999%;
+  padding-bottom: 50px;
+}
+
+@media only screen and (max-width: 700px) {
+  .responsive {
+    width: 49.99999%;
+    margin: 6px 0;
+  }
+}
+
+@media only screen and (max-width: 500px) {
+  .responsive {
+    width: 100%;
+  }
+}
+
+.clearfix:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.button {
+  background-color: gold;
+  border: none;
+  color: black;
+  padding: 10px 10px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 16px;
+}
+
+.button:hover {
+    color: white;
+}
+
+.ban{
+  background-color: gold;
+  border: none;
+  color: black;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  margin: 4px 2px;
+  cursor: pointer;
+  position: relative;
+}
+.ban:hover {
+    color: white;
+    background-color: black;
+}
+
+        .bg-text {
+        background-color: rgb(0,0,0);
+        background-color: rgba(0,0,0, 0.4);
+        color: white;
+        font-weight: bold;
+        border: 3px solid #f1f1f1;
+        position: absolute;
+        top: 50%;
+        left: 80%;
+        transform: translate(-50%, -50%);
+        z-index: 2;
+        width: 25%;
+        padding: 20px;
+        text-align: center;
+        overflow: auto;
+        }
+
+.banner{
+    position: absolute;
+}
+
+</style>
+   <div id="aboutus">
+    <header class="header">
+    <nav>
+        <ul> 
+            <div class="nav"><li><a href="index.html">Home</a></li></div>
+            <div class="nav"><li><a href="product.html">Product</a></li></div>
+            <li><div class="nav"><a href="blog.html">Blog</a></div></li>
+            <div class="nav"><li><a href="aboutus.html">About Us</a></li></div>
+            <div class="nav"><li><a href="contact.html">Contact</a></li></div>
+        </ul>
+    </nav>
+
+    <div class="logo">
+     <img src="Assets/Versace.png" width="121"alt="Logo">
+    </div></header>
+
+<div id="mySidenav" class="sidenav">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+  <a href="#Featured">Featured</a>
+  <a href="#Men">Men</a>
+  <a href="#Women">Women</a>
+  <a href="#Accessories">Accessories</a>
+</div>
+
+<div id="main">
+  <span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776; Products</span>
+  <hr>
+  <p>‎</p>
+  <div id="banner">
+    <img src="Assets/ba.avif" alt="FALL-WINTER 2024" width="100%">
+    <div class="bg-text"><h3>FALL-WINTER 2024</h3><div class="ban"><a href="#Featured" width="20px">SHOP NOW</a></div>
+</div></div>
+    <div id="Featured"><p>‎</p>
+  <h2>Featured Products</h2>
+
+  <div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/pink.avif">
+      <img src="Assets/pink.avif" alt="Baroque Bathrobe" width="600" height="400">
+    </a>
+    <div class="desc"><p>Baroque Bathrobe</p><p><small>RM 2,350</small></p><button class="button">Add to cart</button></div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/wild.avif">
+      <img src="Assets/wild.avif" alt="Wild Barocco Illusion Silk Shirt" width="600" height="400">
+    </a>
+    <div class="desc"><p>Wild Barocco Illusion Silk Shirt</p><p><small>RM 7,600</small></p><button class="button">Add to cart</button></div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/sun.avif">
+      <img src="Assets/sun.avif" alt="Medusa Biggie Sunglasses" width="600" height="400">
+    </a>
+    <div class="desc"><p>Medusa Biggie Sunglasses</p><p><small>RM 1,309</small></p><button class="button">Add to cart</button></div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/silk.avif">
+      <img src="Assets/silk.avif" alt="Barocco Silk Shirt" width="600" height="400">
+    </a>
+    <div class="desc"><p>Barocco Silk Shirt</p><p><small>RM 7,400</small></p><button class="button">Add to cart</button></div>
+  </div><p>‎</p>
+</div>
+</div>
+
+  <hr>
+  <div id="Men"><p>‎</p>
+  <h2>Men</h2>
+
+  <div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/tweed.avif">
+      <img src="Assets/tweed.avif" alt="Tweed Overshirt" width="600" height="400">
+    </a>
+    <div class="desc"><p>Tweed Overshirt‎‎‎‎</p><p><small>RM 11,800</small></p><button class="button">Add to cart</button></div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/sh.avif">
+      <img src="Assets/sh.avif" alt="Leopard Versace Mercury M_VS_01 Sneakers" width="600" height="400">
+    </a>
+    <div class="desc"><p>Leopard Versace Mercury Sneakers</p><p><small>RM 5,500</small></p><button class="button">Add to cart</button></div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/ver.avif">
+      <img src="Assets/ver.avif" alt="Embroidered Versace Wild Stamp T-Shirt" width="600" height="400">
+    </a>
+    <div class="desc"><p>Embroidered Versace Wild Stamp T-Shirt</p><p><small>RM 4,450</small></p><button class="button">Add to cart</button></div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/er.avif">
+      <img src="Assets/er.avif" alt="Shearling-Collar Leather Bomber Jacket" width="600" height="400">
+    </a>
+    <div class="desc"><p>Shearling-Collar Leather Bomber Jacket</p><p><small>RM 24,150</small></p><button class="button">Add to cart</button></div>
+  </div><p>‎</p>
+</div>
+
+  <div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/vil.avif">
+      <img src="Assets/vil.avif" alt="Villa Shearling Driver Shoes" width="600" height="400">
+    </a>
+    <div class="desc"><p>Villa Shearling Driver Shoes</p><p><small>RM 4,950</small></p><button class="button">Add to cart</button></div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/lu.avif">
+      <img src="Assets/lu.avif" alt="Wool Cutout Sweater" width="600" height="400">
+    </a>
+    <div class="desc"><p>Wool Cutout Sweater</p><p><small>RM 9,550</small></p><button class="button">Add to cart</button></div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/leo.avif">
+      <img src="Assets/leo.avif" alt="Leopard Villa Ankle Boots" width="600" height="400">
+    </a>
+    <div class="desc"><p>Leopard Villa Ankle Boots T-Shirt</p><p><small>RM 7,200</small></p><button class="button">Add to cart</button></div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/si.avif">
+      <img src="Assets/si.avif" alt="Barocco Silk Shirt" width="600" height="400">
+    </a>
+    <div class="desc"><p>Barocco Silk Shirt</p><p><small>RM 8,450</small></p><button class="button">Add to cart</button></div>
+  </div><p>‎</p>
+</div>
+</div>
+
+
+  <p>‎</p>
+  <hr><div id="Women"><p>‎</p>
+  <h2>Women</h2>
+
+    <div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/dr.avif">
+      <img src="Assets/dr.avif" alt="Wild Barocco Silk Draped Bodysuit" width="600" height="400">
+    </a>
+    <div class="desc"><p>Wild Barocco Silk Draped Bodysuit</p><p><small>RM 6,500</small></p><button class="button">Add to cart</button></div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/mini.avif">
+      <img src="Assets/mini.avif" alt="Wild Barocco Lavalliere Pleated Mini Dress" width="600" height="400">
+    </a>
+    <div class="desc"><p>Wild Barocco Lavalliere Pleated Mini Dress</p><p><small>RM 13,800</small></p><button class="button">Add to cart</button></div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/cor.avif">
+      <img src="Assets/cor.avif" alt="Wild Barocco Silk cady Corset Bodysuit" width="600" height="400">
+    </a>
+    <div class="desc"><p>Wild Barocco Silk cady Corset Bodysuit</p><p><small>RM 11,200</small></p><button class="button">Add to cart</button></div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/mi.avif">
+      <img src="Assets/mi.avif" alt="Wild Barocco Fitted Midi Dress" width="600" height="400">
+    </a>
+    <div class="desc"><p>Wild Barocco Fitted Midi Dress</p><p><small>RM 10,050</small></p><button class="button">Add to cart</button></div>
+  </div><p>‎</p>
+</div>
+
+  <div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/sk.avif">
+      <img src="Assets/sk.avif" alt="Medusa '95 Denim Tube Skirt" width="600" height="400">
+    </a>
+    <div class="desc"><p>Medusa '95 Denim Tube Skirt</p><p><small>RM 4,800</small></p><button class="button">Add to cart</button></div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/sa.avif">
+      <img src="Assets/sa.avif" alt="Leopard Jacquard Satin Shirt" width="600" height="400">
+    </a>
+    <div class="desc"><p>Leopard Jacquard Satin Shirt</p><p><small>RM 7,600</small></p><button class="button">Add to cart</button></div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/de.avif">
+      <img src="Assets/de.avif" alt="Denim Boxy Jacket" width="600" height="400">
+    </a>
+    <div class="desc"><p>Denim Boxy Jacket</p><p><small>RM 7,050</small></p><button class="button">Add to cart</button></div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/shi.avif">
+      <img src="Assets/shi.avif" alt="Metal Mesh Slip Mini Dress" width="600" height="400">
+    </a>
+    <div class="desc"><p>Metal Mesh Slip Mini Dress</p><p><small>RM 20,250</small></p><button class="button">Add to cart</button></div>
+  </div><p>‎</p>
+</div>
+
+</div>
+
+  <p>‎</p>
+  <hr><div id="Accessories"><p>‎</p>
+  <h2>Accessories</h2>
+
+    <div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/cargo.avif">
+      <img src="Assets/cargo.avif" alt="Cargo Wallet" width="600" height="400">
+    </a>
+    <div class="desc"><p>Cargo Wallet</p><p><small>RM 2,550</small></p><button class="button">Add to cart</button></div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/card.avif">
+      <img src="Assets/card.avif" alt="Cargo Cardholder" width="600" height="400">
+    </a>
+    <div class="desc"><p>Cargo Cardholder</p><p><small>RM 2,200</small></p><button class="button">Add to cart</button></div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/qua.avif">
+      <img src="Assets/qua.avif" alt="Barocco Jacquard Wallet" width="600" height="400">
+    </a>
+    <div class="desc"><p>Barocco Jacquard Wallet</p><p><small>RM 1,950</small></p><button class="button">Add to cart</button></div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/leopard.avif">
+      <img src="Assets/leopard.avif" alt="Leopard Medusa Biggie Cardholder" width="600" height="400">
+    </a>
+    <div class="desc"><p>Leopard Medusa Biggie Cardholder</p><p><small>RM 2,300</small></p><button class="button">Add to cart</button></div>
+  </div><p>‎</p>
+</div>
+
+  <div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/bind.avif">
+      <img src="Assets/bind.avif" alt="Bind Chain Belt 3 cm" width="600" height="400">
+    </a>
+    <div class="desc"><p>Bind Chain Belt 3 cm</p><p><small>RM 11,100</small></p><button class="button">Add to cart</button></div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/putih.avif">
+      <img src="Assets/putih.avif" alt="La Medusa Leather Belt 3,5 cm" width="600" height="400">
+    </a>
+    <div class="desc"><p>La Medusa Leather Belt 3,5 cm</p><p><small>RM 2,800</small></p><button class="button">Add to cart</button></div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/hee.avif">
+      <img src="Assets/hee.avif" alt="Leopard Medusa Heritage Belt 3 cm" width="600" height="400">
+    </a>
+    <div class="desc"><p>Leopard Medusa Heritage Belt 3 cm</p><p><small>RM 5,300</small></p><button class="button">Add to cart</button></div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="Assets/tal.avif">
+      <img src="Assets/tal.avif" alt="La Medusa Crystal Leather Belt 4 cm" width="600" height="400">
+    </a>
+    <div class="desc"><p>La Medusa Crystal Leather Belt 4 cm</p><p><small>RM 3,350</small></p><button class="button">Add to cart</button></div>
+  </div><p>‎</p>
+</div>
+
+</div>
+
+</div>
+
+<script>
+function openNav() {
+  document.getElementById("mySidenav").style.width = "250px";
+  document.getElementById("main").style.marginLeft = "250px";
+}
+
+function closeNav() {
+  document.getElementById("mySidenav").style.width = "0";
+  document.getElementById("main").style.marginLeft= "0";
+}
+</script>
+
+
+</div>
+</body>

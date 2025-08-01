@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html> 
+<head>  
+    <title>Versace</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<style>
+            body, html {
+        background-color: white;
+        height: 100%;
+        margin: 0;
+        background-attachment: fixed;
+        font-family: Helvetica;
+        }
+    p {
+        font-family: Helvetica;
+    }
+
+        nav {
+            background-color: #FFD700;
+            padding: 0px;
+        }
+        ul {
+            list-style-type: none;
+            float: right;
+            margin: 0;
+            background-color: #FFD700;
+            padding: 0;
+            display: flex; /* Display list items in a row */
+        }
+
+        a {
+            color: black;
+            text-decoration: none;
+            padding: 20px 20px;
+            display: block;
+        }
+        a:hover {
+            border-radius: 0px;
+            color: white;
+            padding: 8x 8px;
+        }
+        .nav{
+            margin-right: 20px;
+            background-color: #FFD700;
+            float: right;
+            display: inline-block;
+        }     
+        .header {
+            background-color: #FFD700;
+        }
+
+        * {
+  box-sizing: border-box;
+}
+
+input[type=text], select, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  resize: vertical;
+}
+
+label {
+  padding: 12px 12px 12px 0;
+  display: inline-block;
+}
+
+input[type=submit] {
+  background-color: #04AA6D;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  float: right;
+}
+
+input[type=submit]:hover {
+  background-color: #45a049;
+}
+
+.container {
+  margin: 100px;
+  border-radius: 5px;
+  background-color: #f2f2f2;
+  padding: 20px;
+}
+
+.col-25 {
+  float: left;
+  width: 25%;
+  margin-top: 6px;
+}
+
+.col-75 {
+  float: left;
+  width: 75%;
+  margin-top: 6px;
+}
+
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+@media screen and (max-width: 600px) {
+  .col-25, .col-75, input[type=submit] {
+    width: 100%;
+    margin-top: 0;
+  }
+}
+        .footer {
+        left: 0;
+        bottom: 0;
+        background-color: black;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+        }
+
+        .footer img{
+        display: inline-table;
+        padding: 5px 17px;
+        }
+
+        #facebook {
+        display: inline-block;
+        }
+        #instagram {
+        display: inline-block;
+        }
+        #youtube {
+        display: inline-block;
+        }
+
+        .con {
+  background-color:#FFFFFF;
+  margin: none;
+}
+.tact {
+  width: 800px;
+  length: 1200px;
+  overflow:auto;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  border: 1px solid whitesmoke;
+  width: 100%;
+  length: 50%;
+  border: 1px solid #ddd;
+}
+
+th, td {
+  text-align: left;
+  padding: 18px;
+}
+
+tr:nth-child(even){background-color: #f2f2f2}
+</style>
+</head>
+<body>
+
+</style>
+   <div id="contact">
+    <header class="header">
+    <nav>
+        <ul> 
+            <div class="nav"><li><a href="index.html">Home</a></li></div>
+            <div class="nav"><li><a href="product.html">Product</a></li></div>
+            <li><div class="nav"><a href="blog.html">Blog</a></div></li>
+            <div class="nav"><li><a href="aboutus.html">About Us</a></li></div>
+            <div class="nav"><li><a href="contact.html">Contact</a></li></div>
+        </ul>
+    </nav>
+
+    <div class="logo">
+     <img src="Assets/Versace.png" width="121"alt="Logo">
+    </div></header>
+
+<center><p>‎</p>
+<h2>ANY REQUESTS OR INQUIRIES?</h2>
+<p>‎</p></center>
+
+    <div class="container">
+  <form action="/action_page.php">
+    <div class="row">
+      <div class="col-25">
+        <label for="fname">First Name</label>
+      </div>
+      <div class="col-75">
+        <input type="text" id="fname" name="firstname" placeholder="Your name..">
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col-25">
+        <label for="lname">Last Name</label>
+      </div>
+      <div class="col-75">
+        <input type="text" id="lname" name="lastname" placeholder="Your last name..">
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col-25">
+        <label for="country">Country</label>
+      </div>
+      <div class="col-75">
+           <input type="text" id="lname" name="country" placeholder="Your country..">
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col-25">
+        <label for="subject">Requests/Inquiries</label>
+      </div>
+      <div class="col-75">
+        <textarea id="subject" name="subject" placeholder="Write something.." style="height:200px"></textarea>
+      </div>
+    </div>
+    <div class="row">
+      <input type="submit" value="Submit">
+    </div>
+  </form>
+</div>
+<p>‎</p><hr><p>‎</p>
+<center><H2>Versace's Company Location</H2>
+    <div style="overflow:hidden;resize:none;max-width:100%;width:800px;height:500px;"><div id="google-maps-canvas" style="height:100%; width:100%;max-width:100%;"><iframe style="height:100%;width:100%;border:0;" frameborder="0" src="https://www.google.com/maps/embed/v1/place?q=Pza+Einaudi+Luigi+4+Milano+Lombardia,++20124,+Milan,+Italy&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8"></iframe></div><a class="embed-ded-maphtml" rel="nofollow" href="https://www.bootstrapskins.com/themes" id="authmaps-data">premium bootstrap themes</a><style>#google-maps-canvas img.text-marker{max-width:none!important;background:none!important;}img{max-width:none}</style></div></center>
+
+<center><p>‎</p><hr><p>‎</p>
+<h2>CONTACT INFO</h2>
+<p>‎</p>
+
+<div class="con" style="overflow-x:auto;" style="overflow-y:auto;">
+    <p> Our Client Service can assist you in the following languages :</p>
+    <p><b>EMEA:</b> English, Italian, German, French, Spanish, Arabic</p>
+    <p><b>AMERICAS:</b> English, French, Spanish</p>
+    <p><b>APAC:</b> English, Mandarin, Cantonese, Mandarin, Japanese, Korean</p><p>‎</p>
+    <p>Email Address : <u>costumer-service@us.versace.com</u></p>
+    <div class="tact">
+<table>
+    <tr><th>Country</th><th>Contact</th><th>Opening Hours</th></tr>
+    <tr><td>Albania</td><td><u>+39 02 36264581</u></td><td>Monday to Friday 9am - 7pm (ET)</td></tr>
+    <tr><td>Argentina</td><td><u>+1 551 3070016</u></td><td>Monday to Friday 9am - 6pm (ET)</td></tr>
+    <tr><td>Armenia</td><td><u>+39 02 36264581</u></td><td>Monday to Friday 11am - 9pm (AMT)</td></tr>
+    <tr><td>Australia</td><td><u>+39 02 36264581</u></td><td>Monday to Friday 11am - 9pm (AMT)</td></tr>
+    <tr><td>Bahamas</td><td><u>+1 551 3070016</u></td><td>Monday to Friday 8am - 10pm (ET)</td></tr>
+    <tr><td>Bahrain</td><td><u>+39 02 36264581</u></td><td>Monday to Friday 10am - 8pm (AST Arabia)</td></tr>
+    <tr><td>Bolivia</td><td><u>+1 551 3070016</u></td><td>Monday to Friday 9am - 6pm (ET)</td></tr>
+    <tr><td>Bosnia & Herzegovina</td><td><u>+39 02 36264581</u></td><td>Monday to Friday 10am - 8pm (AST Arabia)</td></tr>
+    <tr><td>Brazil</td><td><u>+1 551 3070016</u></td><td>Monday to Friday 9am - 6pm (ET)</td></tr>
+    <tr><td>Cambodia</td><td><u>+852 30010023</u></td><td>Monday to Friday 8am - 5pm (ICT)</td></tr>
+    <tr><td>Canada</td><td><u>+1 833 9573018</u></td><td>Monday to Friday 9am - 6pm (ET)</td></tr>
+    <tr><td>Chile</td><td><u>+1 551 3070016</u></td><td>Monday to Friday 9am - 6pm (ET)</td></tr>
+    <tr><td>Cambodia</td><td><u>+1 551 3070016</u></td><td>Monday to Friday 9am - 6pm (ET)</td></tr>
+    <tr><td>Costa Rica</td><td><u>+1 551 3070016</u></td><td>Monday to Friday 9am - 6pm (ET)</td></tr>
+    <tr><td>Ecuador</td><td><u>+1 551 3070016</u></td><td>Monday to Friday 9am - 6pm (ET)</td></tr>
+    <tr><td>Georgia</td><td><u>+39 02 36264581</u></td><td>Monday to Friday 10am - 8pm (MSK)</td></tr>
+    <tr><td>Hong Kong, China</td><td><u>+852 30010023</u></td><td>Monday to Friday 9am - 6pm (HKT)</td></tr>
+    <tr><td>Iceland</td><td><u>+39 02 36264581</u></td><td>Monday to Friday 7am - 5pm (GMT)</td></tr>
+    <tr><td>Indonesia</td><td><u>+62 78030114849</u></td><td>Monday to Friday 10am - 8pm (WIB)</td></tr>
+    <tr><td>Kazakhstan</td><td><u>+852 30010023</u></td><td>Monday to Friday 7am - 4pm (AQTT)</td></tr>
+    <tr><td>Kuwait</td><td><u>+39 02 36264581</u></td><td>Monday to Friday 10am - 8pm (AST Arabia)</td></tr>
+    <tr><td>Lebanon</td><td><u>+39 02 36264581</u></td><td>Monday to Friday 10am - 8pm (EET)</td></tr>
+    <tr><td>Macau, China</td><td><u>+853 62626316</u></td><td>Monday to Friday 9am - 6pm (CST)</td></tr>
+    <tr><td>Malaysia</td><td><u>+60 377240202</u></td><td>Monday to Friday 9am - 6pm (MYT)</td></tr>
+    <tr><td>Mexico</td><td><u>+1 551 3070016</u></td><td>Monday to Friday 9am - 6pm (ET)</td></tr>
+    <tr><td>Moldova</td><td><u>+39 02 36264581</u></td><td>Monday to Friday 10am - 8pm (EET)</td></tr>
+    <tr><td>Montenegro</td><td><u>+39 02 36264581</u></td><td>Monday to Friday 9am - 7pm (CET)</td></tr>
+    <tr><td>Morocco</td><td><u>+39 02 36264581</u></td><td>Monday to Friday 9am - 7pm (CET)</td></tr>
+    <tr><td>New Zealand</td><td><u>+852 30010023</u></td><td>Monday to Friday 1am - 10pm (NZST)</td></tr>
+    <tr><td>Nigeria</td><td><u>+39 02 36264581</u></td><td>Monday to Friday 7am - 7pm (WAT)</td></tr>
+    <tr><td>Norway</td><td><u>+39 02 36264581</u></td><td>Monday to Friday 9am - 7pm (CET)</td></tr>
+    <tr><td>Oman</td><td><u>+39 02 36264581</u></td><td>Monday to Friday 11am - 9pm (GST)</td></tr>
+    <tr><td>Pakistan</td><td><u>+852 30010023</u></td><td>Monday to Friday 6am - 3pm (HKT)</td></tr>
+    <tr><td>Paraguay</td><td><u>+1551 3070016</u></td><td>Monday to Friday 9am - 6pm (ET)</td></tr>
+    <tr><td>Peru</td><td><u>+1 551 3070016</u></td><td>Monday to Friday 9am - 6pm (ET)</td></tr>
+    <tr><td>Philippines</td><td><u>+852 30010023</u></td><td>Monday to Friday 9am - 6pm (HKT)</td></tr>
+    <tr><td>Puerto Rico</td><td><u>+1 551 3070016</u></td><td>Monday to Friday 9am - 6pm (ET)</td></tr>
+    <tr><td>Qatar</td><td><u>+39 02 36264581</u></td><td>Monday to Friday 10am - 8pm (AST Arabia)</td></tr>
+    <tr><td>Saudi Arabia</td><td><u>+39 02 36264581</u></td><td>Monday to Friday 10am - 8pm (AST Arabia)</td></tr>
+    <tr><td>Serbia</td><td><u>+39 02 36264581</u></td><td>Monday to Friday 9am -7pm (CET)</td></tr>
+    <tr><td>Singapore</td><td><u>+65 66222022</u></td><td>Monday to Friday 9am - 6pm (SGT)</td></tr>
+    <tr><td>South Africa</td><td><u>+39 02 36264581</u></td><td>Monday to Friday 9am - 7pm (CET)</td></tr>
+    <tr><td>South Korea</td><td><u>+82 234834806</u></td><td>Monday to Friday 10am - 7pm (KST)</td></tr>
+    <tr><td>Switzerland</td><td><u>+39 02 36264583</u></td><td>Monday to Friday 9am - 7pm (CET)</td></tr>
+    <tr><td>Taiwan, China</td><td><u>+886 226507480</u></td><td>Monday to Friday 9am - 6pm (CST)</td></tr>
+    <tr><td>Thailand</td><td><u>+852 30010023</u></td><td>Monday to Friday 9am - 6pm (HKT)</td></tr>
+    <tr><td>Turkey</td><td><u>+39 02 36264581</u></td><td>Monday to Friday 9am - 7pm (CET)</td></tr>
+    <tr><td>UAE</td><td><u>+971 800035770228</u></td><td>Monday to Friday 9am - 6pm (CET)</td></tr>
+    <tr><td>Ukraine</td><td><u>+39 02 36264581</u></td><td>Monday to Friday 9am - 7pm (CET)</td></tr>
+    <tr><td>Uzbekistan</td><td><u>+852 30010023</u></td><td>Monday to Friday 6am - 3pm (UZT)</td></tr>
+    <tr><td>Vietnam</td><td><u>+852 30010023</u></td><td>Monday to Friday 9am - 6pm (HKT)</td></tr>
+</table>
+
+    </div></div></center></div>
+</center><p>‎</p><p>‎</p>
+
+<div class="footer">
+    <h2>SOCIAL MEDIAS</h2>
+    <li id="facebook"><a href="https://www.facebook.com/versace/"><img src="Assets/facebook.png" width="60"></a></li>
+    <li id="instagram"><a href="https://www.instagram.com/versace/"><img src="Assets/instagram.png" width="60"></a></li>
+    <li id="youtube"><a href="https://www.youtube.com/channel/UCrx5pVziMo1qzF8isicR5SQ"><img src="Assets/youtube.png" width="60"></a></li>
+</div>
+
+</body>
+</html>
